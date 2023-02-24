@@ -1,4 +1,4 @@
-Aleyna
-Bekir
-Kutalmış
-İbrahim
+* Aleyna
+* Bekir
+* Kutalmış
+* İbrahim
